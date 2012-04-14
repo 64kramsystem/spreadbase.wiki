@@ -1,7 +1,6 @@
 - ~~add minimal wiki page~~
 - add column names
   - what is column repeat etc.?
-- default sheet
 - add build pattern module
 - add prettify_content option to opendocument encoder
 - formulas
