@@ -1,7 +1,7 @@
 - ~~add minimal wiki page~~
 - ~~add prettify_content option to opendocument encoder~~
 - data types
-  - datetime vs. date vs. time
+  - ~~datetime vs. date vs. time~~
   - percentage
   - formula
 - add build pattern module
