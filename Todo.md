@@ -4,8 +4,8 @@
   - ~~datetime vs. date vs. time~~
   - ~~percentage~~
   - ~~remove text for calculating cells~~
-  - formula (remove text)
-  - refactor cell: text is optional
+  - ~~formula~~
+- refactor cell: text is optional
 - add build pattern module
 - parser for dates formatting; use treetop/other or write manually?
 - what is column repeat etc.?
