@@ -12,3 +12,4 @@
 - add comments explaining the format, all over!
 - document rubyzip behavior
 - use gem format
+- column/row size
