@@ -1,0 +1,9 @@
+- ~~add minimal wiki page~~
+- add build pattern module
+- add prettify_content option to opendocument encoder
+- formulas
+- parser for dates formatting; use treetop/other or write manually?
+- prevent garbage input
+- add comments explaining the format, all over!
+- document rubyzip behavior
+- use gem format
