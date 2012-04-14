@@ -5,9 +5,11 @@
   - percentage
   - formula
 - add build pattern module
-- what is column repeat etc.?
 - parser for dates formatting; use treetop/other or write manually?
-- prevent garbage input
+- what is column repeat etc.?
+- prevent garbage input/output
+  - enforce table name
+  - remove text for calculating cells
 - add comments explaining the format, all over!
 - document rubyzip behavior
 - use gem format
