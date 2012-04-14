@@ -3,7 +3,7 @@ It's not really possible to test the correctness of the logical structure. Strin
 
 The logic of the testing is therefore a run of the cycle:
 
-  in_data => encoding => decoding => out_data
+    in_data => encoding => decoding => out_data
 
 ensuring that in_data equals out_data.
 
