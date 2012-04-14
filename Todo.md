@@ -2,14 +2,15 @@
 - ~~add prettify_content option to opendocument encoder~~
 - data types
   - ~~datetime vs. date vs. time~~
-  - percentage
-  - formula
+  - ~~percentage~~
+  - ~~remove text for calculating cells~~
+  - formula (remove text)
 - add build pattern module
 - parser for dates formatting; use treetop/other or write manually?
 - what is column repeat etc.?
 - prevent garbage input/output
   - enforce table name
-  - remove text for calculating cells
+  - ...
 - add comments explaining the format, all over!
 - document rubyzip behavior
 - use gem format
