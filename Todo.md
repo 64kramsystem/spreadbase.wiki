@@ -7,7 +7,7 @@
   - ~~formula~~
 - ~~refactor cell: text is optional~~
 - ~~license: lgpl or bsd?~~
-- add license on top of the files, and squash commits
+- ~~add license on top of the files, and squash commits~~
 - add build pattern module
 - parser for dates formatting; use treetop/other or write manually?
 - add missing specs
