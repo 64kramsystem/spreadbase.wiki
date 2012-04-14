@@ -13,7 +13,8 @@
 - prevent garbage input/output
   - enforce table name
   - ...
-- add comments explaining the format, all over!
-- document rubyzip behavior
+- document
+  - explaining the format, all over!
+  - rubyzip behavior
 - use gem format
 - column/row size
