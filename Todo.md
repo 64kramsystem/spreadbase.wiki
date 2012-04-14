@@ -7,10 +7,10 @@
   - ~~formula~~
 - ~~refactor cell: text is optional~~
 - ~~license: lgpl or bsd?~~
+- add license on top of the files, and squash commits
 - add build pattern module
 - parser for dates formatting; use treetop/other or write manually?
 - add missing specs
-- add license on top of the files
 - what is column repeat etc.?
 - prevent garbage input/output
   - enforce table name
