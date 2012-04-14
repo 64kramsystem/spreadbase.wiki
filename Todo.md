@@ -1,6 +1,6 @@
 - ~~add minimal wiki page~~
 - ~~add prettify_content option to opendocument encoder~~
-- data types
+- ~~data types~~
   - ~~datetime vs. date vs. time~~
   - ~~percentage~~
   - ~~remove text for calculating cells~~
@@ -8,6 +8,7 @@
 - ~~refactor cell: text is optional~~
 - add build pattern module
 - parser for dates formatting; use treetop/other or write manually?
+- add missing specs
 - what is column repeat etc.?
 - prevent garbage input/output
   - enforce table name
