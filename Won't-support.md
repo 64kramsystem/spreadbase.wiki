@@ -1,0 +1,2 @@
+- custom styles (e.g. custom date formatting)
+- spreadsheet separators
