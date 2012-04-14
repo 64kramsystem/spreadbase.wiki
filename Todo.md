@@ -9,7 +9,11 @@
 - ~~license: lgpl or bsd?~~
 - ~~add license on top of the files, and squash commits~~
 - add build pattern module
-- parser for dates formatting; use treetop/other or write manually?
+  - ~~design~~
+  * code
+  - test
+  - parser for dates formatting
+    - use treetop/other or write manually?
 - add missing specs
 - what is column repeat etc.?
 - prevent garbage input/output
