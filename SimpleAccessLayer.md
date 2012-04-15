@@ -2,7 +2,6 @@
 
     document   = Document.new
     tables     = document.tables
-    columns    = document.columns           \# columns only contain styles
     value      = table[ 1, 2 ]
     value      = table[ 'A', 2 ]            \# the column name is case-insensitive
     row_values = table.row( 1 )             \# no styles are included; only data
