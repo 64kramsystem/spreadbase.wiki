@@ -23,7 +23,7 @@
 - document
   - explaining the format, all over!
   - add targets (specify windows on demand, if required)
-  - rubyzip behavior
+  - rubyzip behavior on blog
 - test ruby 1.8.7/1.9.1/1.9.2
 - test on mac
 - use gem format
