@@ -11,13 +11,13 @@
 - add build pattern module
   - ~~design~~
   * code
+    - how are empty rows/columns? column repeat?h
   - test
   - add date style to style
   - parser for dates formatting
     - use treetop/other or write manually?
 - add missing specs
 - remove DocumentFile?
-- what is column repeat etc.?
 - prevent garbage input/output
   - enforce table name
   - ...
