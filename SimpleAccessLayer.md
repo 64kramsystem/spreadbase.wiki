@@ -17,10 +17,6 @@
 
     my_style = document.styles.last
 
-    document.default_dates_style   = my_style
-    document.default_numbers_style = my_style_2
-    document.default_floats_style  = my_style_3
-
     # All the Style references can be passed both by name or by Style instance.
     # The second entry is the column styles. columns can be passed, or style
     # instances.
