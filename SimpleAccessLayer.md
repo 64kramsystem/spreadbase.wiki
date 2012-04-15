@@ -25,7 +25,6 @@ Each data entry can have two formats:
     [ <object>, <style> ]
 
 An \<object\> can be nil.  
-All the Style references can be passed both by name or by Style instance.  
 
 ## Writing to cells
 
