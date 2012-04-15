@@ -1,3 +1,23 @@
+# SimpleAccessLayer
+
+- ~~document   = Document.new~~
+- ~~Table.new~~
+- ~~tables     = document.tables~~
+- ~~value      = table[ 1, 2 ]~~
+- ~~value      = table[ 'A', 2 ]~~
+- ~~table[ 1, 2 ] = 'abc'~~
+- ~~table[ 1, 3 ] = [ 'abc', my_style ]~~
+- ~~table[ 'A', 2 ]  = 'abc'              # letters are legal column identifiers for all the methods~~
+- ~~row_values = table.row( 1 )~~
+- ~~table.delete_row( 1 )~~
+- table.insert_row( 1, row_definition)
+- table.column( 1 )                       # returns the values.
+- table.delete_column( 1 )
+- table.insert_column( 1, column_definition )
+- document.styles << Style.new( 'style_name', :bold, :date => 'YYYY-MM-DD' )
+
+# General map
+
 - ~~add minimal wiki page~~
 - ~~add prettify_content option to opendocument encoder~~
 - ~~data types~~
@@ -11,7 +31,12 @@
 - add build pattern module
   - ~~design~~
   * code
+    - base interface
+    - styles merge
+    - learn how to encode code documentation
+    - from raw
     - how are empty rows/columns? column repeat?h
+  - document thoroughly
   - test
   - add date style to style
   - parser for dates formatting
