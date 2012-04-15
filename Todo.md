@@ -12,6 +12,7 @@
   - ~~design~~
   * code
   - test
+  - add date style to style
   - parser for dates formatting
     - use treetop/other or write manually?
 - add missing specs
