@@ -10,17 +10,17 @@
 - ~~refactor cell: text is optional~~
 - ~~license: lgpl or bsd?~~
 - ~~add license on top of the files, and squash commits~~
-- add build pattern module
+* builder pattern 1
   - ~~think~~
-  - code
-    - ~~base Document/Table interfaces~~
-    * UTs Document/Table interfaces
-    - document styles interface. never expose? allow addition only? deletion? nothing at all?
-    - styles merge
-    - check/handle empty styles/values and off-limits, and internal representation
-    - learn how to encode code documentation
-    - from raw
-    - how are empty rows/columns? column repeat?
+  - ~~base Document/Table interfaces~~
+  * UTs Document/Table interfaces
+  - document styles interface. never expose? allow addition only? deletion? nothing at all?
+  - styles merge
+  - check/handle empty styles/values and off-limits, and internal representation
+  - learn how to encode code documentation
+  - from raw
+  - how are empty rows/columns? column repeat?
+- builder pattern 2
   - document thoroughly
   - test
   - add date style to style
