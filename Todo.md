@@ -14,7 +14,6 @@
 - ~~table.column( 1 )                       # returns the values.~~
 - ~~table.delete_column( 1 )~~
 - ~~table.insert_column( column_definition, 1 )~~
-- document.styles << Style.new( 'style_name', :bold, :date => 'YYYY-MM-DD' )
 
 # General map
 
@@ -31,12 +30,13 @@
 - add build pattern module
   - ~~design~~
   * code
-    - base interface
+    * base interface
+    - document styles interface. never expose? allow addition only? deletion? nothing at all?
     - styles merge
-    - check/handle empty styles/values, and internal representation
+    - check/handle empty styles/values and off-limits, and internal representation
     - learn how to encode code documentation
     - from raw
-    - how are empty rows/columns? column repeat?h
+    - how are empty rows/columns? column repeat?
   - document thoroughly
   - test
   - add date style to style
