@@ -10,10 +10,10 @@
 - ~~table[ 'A', 2 ]  = 'abc'              # letters are legal column identifiers for all the methods~~
 - ~~row_values = table.row( 1 )~~
 - ~~table.delete_row( 1 )~~
-- table.insert_row( 1, row_definition)
-- table.column( 1 )                       # returns the values.
-- table.delete_column( 1 )
-- table.insert_column( 1, column_definition )
+- ~~table.insert_row( row_definition, 1)~~
+- ~~table.column( 1 )                       # returns the values.~~
+- ~~table.delete_column( 1 )~~
+- ~~table.insert_column( column_definition, 1 )~~
 - document.styles << Style.new( 'style_name', :bold, :date => 'YYYY-MM-DD' )
 
 # General map
@@ -33,6 +33,7 @@
   * code
     - base interface
     - styles merge
+    - check/handle empty styles/values, and internal representation
     - learn how to encode code documentation
     - from raw
     - how are empty rows/columns? column repeat?h
