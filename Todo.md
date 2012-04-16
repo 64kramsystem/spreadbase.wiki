@@ -12,7 +12,7 @@
 - ~~add license on top of the files, and squash commits~~
 - add build pattern module
   - ~~think~~
-  * code
+  - code
     - ~~base Document/Table interfaces~~
     * UTs Document/Table interfaces
     - document styles interface. never expose? allow addition only? deletion? nothing at all?
