@@ -11,7 +11,7 @@
 - ~~license: lgpl or bsd?~~
 - ~~add license on top of the files, and squash commits~~
 - add build pattern module
-  - ~~design~~
+  - ~~think~~
   * code
     - ~~base Document/Table interfaces~~
     * UTs Document/Table interfaces
