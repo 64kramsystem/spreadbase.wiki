@@ -1,20 +1,3 @@
-# SimpleAccessLayer
-
-- ~~document   = Document.new~~
-- ~~Table.new~~
-- ~~tables     = document.tables~~
-- ~~value      = table[ 1, 2 ]~~
-- ~~value      = table[ 'A', 2 ]~~
-- ~~table[ 1, 2 ] = 'abc'~~
-- ~~table[ 1, 3 ] = [ 'abc', my_style ]~~
-- ~~table[ 'A', 2 ]  = 'abc'              # letters are legal column identifiers for all the methods~~
-- ~~row_values = table.row( 1 )~~
-- ~~table.delete_row( 1 )~~
-- ~~table.insert_row( row_definition, 1)~~
-- ~~table.column( 1 )                       # returns the values.~~
-- ~~table.delete_column( 1 )~~
-- ~~table.insert_column( column_definition, 1 )~~
-
 # General map
 
 - ~~add minimal wiki page~~
@@ -30,7 +13,8 @@
 - add build pattern module
   - ~~design~~
   * code
-    * base interface
+    - ~~base Document/Table interfaces~~
+    * UTs Document/Table interfaces
     - document styles interface. never expose? allow addition only? deletion? nothing at all?
     - styles merge
     - check/handle empty styles/values and off-limits, and internal representation
