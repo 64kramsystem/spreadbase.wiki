@@ -10,7 +10,7 @@
 - ~~refactor cell: text is optional~~
 - ~~license: lgpl or bsd?~~
 - ~~add license on top of the files, and squash commits~~
-* builder pattern 1
+* builder pattern
   - ~~think~~
   - ~~base Document/Table interfaces~~
   * UTs Document/Table interfaces
