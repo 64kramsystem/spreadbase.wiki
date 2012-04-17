@@ -14,18 +14,15 @@
   - ~~think~~
   - ~~base Document/Table interfaces~~
   * UTs Document/Table interfaces
+  - (internal) split row styles in separate array
   - document styles interface. never expose? allow addition only? deletion? nothing at all?
   - styles merge
   - check/handle empty styles/values and off-limits, and internal representation
-  - learn how to encode code documentation
-  - from raw
-  - how are empty rows/columns? column repeat?
-- builder pattern 2
-  - document thoroughly
-  - test
+  - how are encoded empty rows/columns? column repeat?
+  - learn how to encode code documentation; document thoroughly
   - add date style to style
-  - parser for dates formatting
-    - use treetop/other or write manually?
+  - parser for dates formatting (use treetop/other or write manually?)
+  - from raw
 - add missing specs
 - remove DocumentFile?
 - prevent garbage input/output
