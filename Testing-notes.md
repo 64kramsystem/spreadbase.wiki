@@ -8,3 +8,6 @@ The logic of the testing is therefore a run of the cycle:
 ensuring that in_data equals out_data.
 
 Specific tests will be added incrementally along the development.
+
+## Techical notes
+When including a module in a test suite, its constants are not available to the tests, so the "shortcut" modules are declared inside the test suites ("describe" blocks).
