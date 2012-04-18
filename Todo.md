@@ -10,29 +10,34 @@
 - ~~refactor cell: text is optional~~
 - ~~license: lgpl or bsd?~~
 - ~~add license on top of the files, and squash commits~~
-* builder pattern
+- builder pattern
   - ~~think~~
   - ~~base Document/Table interfaces~~
-  * UTs Document/Table interfaces
-  - (internal) split row styles in separate array
-  - document styles interface. never expose? allow addition only? deletion? nothing at all?
+  - ~~UTs Document/Table interfaces~~
+- styles work
+  - remove name from styles
   - styles merge
-  - check/handle empty styles/values and off-limits, and internal representation
-  - how are encoded empty rows/columns? column repeat?
-  - learn how to encode code documentation; document thoroughly
   - add date style to style
   - parser for dates formatting (use treetop/other or write manually?)
+- table internals cleanups
+  - check/handle empty styles/values and off-limits, and internal representation
+  - how are encoded empty rows/columns? column repeat?
+  - it "should employ more data types in the main codec test: percentage, formula, ..."
+  - prevent garbage input/output: enforce table name, ...
+  - column/row size
+- general architecture
+  - remove DocumentFile? add #to_element methods
   - from raw
-- add missing specs
-- remove DocumentFile?
-- prevent garbage input/output
-  - enforce table name
-  - ...
+- use gem format
+
+# Secondary
+
 - document
   - explaining the format, all over!
   - add targets (specify windows on demand, if required)
   - rubyzip behavior on blog
 - test ruby 1.8.7/1.9.1/1.9.2
 - test on mac
-- use gem format
-- column/row size
+- learn how to encode code documentation; document thoroughly
+- document styles interface. never expose? allow addition only? deletion? nothing at all?
+- (internal) split row styles in separate array
