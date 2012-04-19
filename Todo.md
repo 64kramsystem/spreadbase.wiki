@@ -25,6 +25,7 @@
   - styles merge
   - add date style to style
   - parser for dates formatting (use treetop/other or write manually?)
+- support percentage
 - support formulas
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
