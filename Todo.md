@@ -4,10 +4,10 @@
 - ~~complete UTs~~
 - ~~test against real documents~~
   - ~~how are encoded empty rows/columns? column repeat?~~
-- table internals cleanups
-  - check/handle empty styles/values and off-limits, and internal representation
-  - prevent garbage input/output: enforce table name, ...
-  - column/row size
+- ~~table internals cleanups~~
+  - ~~check/handle empty styles/values and off-limits, and internal representation~~
+  - ~~prevent garbage input/output: enforce table name, ...~~
+  - ~~column/row size~~
 - system testing
   - ruby 1.8.7/1.9.1/1.9.2
   - windows/mac
