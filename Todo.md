@@ -16,6 +16,7 @@
   - add API notes
   - update README
 - use gem format
+- further manual testing
 
 ## Next
 - styles work
