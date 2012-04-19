@@ -17,7 +17,7 @@
 - use gem format
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
-  - windows/mac
+  - windows (binary fmode?)/mac
 
 
 ## Next
