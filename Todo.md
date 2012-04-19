@@ -8,8 +8,7 @@
   - ~~check/handle empty styles/values and off-limits, and internal representation~~
   - ~~prevent garbage input/output: enforce table name, ...~~
   - ~~column/row size~~
-- system testing
-  - ~~ruby 1.8.7/1.9.1/1.9.2~~
+- ~~ruby testing (compatibility 1.8.7)~~
 - documentation
   - add internal notes( percentage support; date formatting)
   - add API notes
