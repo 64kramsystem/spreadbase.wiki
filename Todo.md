@@ -1,9 +1,9 @@
 # General map
 
 ## v1.0
-* complete UTs
-* test against real documents
-  * how are encoded empty rows/columns? column repeat?
+- ~~complete UTs
+- ~~test against real documents~~
+  - ~~how are encoded empty rows/columns? column repeat?~~
 - table internals cleanups
   - check/handle empty styles/values and off-limits, and internal representation
   - prevent garbage input/output: enforce table name, ...
