@@ -9,14 +9,16 @@
   - ~~prevent garbage input/output: enforce table name, ...~~
   - ~~column/row size~~
 - system testing
-  - ruby 1.8.7/1.9.1/1.9.2
-  - windows/mac
+  - ~~ruby 1.8.7/1.9.1/1.9.2~~
 - documentation
   - add internal notes( percentage support; date formatting)
   - add API notes
   - update README
 - use gem format
-- further manual testing
+- further testing
+  - more complex files, with programmatic changes => convert films.sqlite
+  - windows/mac
+
 
 ## Next
 - styles work
