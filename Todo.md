@@ -2,8 +2,8 @@
 
 ## v1.0
 * complete UTs
-- test against real documents
-  - how are encoded empty rows/columns? column repeat?
+* test against real documents
+  * how are encoded empty rows/columns? column repeat?
 - table internals cleanups
   - check/handle empty styles/values and off-limits, and internal representation
   - prevent garbage input/output: enforce table name, ...
@@ -12,7 +12,7 @@
   - ruby 1.8.7/1.9.1/1.9.2
   - windows/mac
 - documentation
-  - add internal notes
+  - add internal notes( percentage support; date formatting)
   - add API notes
   - update README
 - use gem format
