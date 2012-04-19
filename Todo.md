@@ -1,7 +1,7 @@
 # General map
 
 ## v1.0
-- ~~complete UTs
+- ~~complete UTs~~
 - ~~test against real documents~~
   - ~~how are encoded empty rows/columns? column repeat?~~
 - table internals cleanups
