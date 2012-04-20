@@ -9,15 +9,16 @@
   - ~~prevent garbage input/output: enforce table name, ...~~
   - ~~column/row size~~
 - ~~ruby testing (compatibility 1.8.7)~~
-- documentation
-  - add internal notes( percentage support; date formatting)
+- ~~documentation~~
+  - ~~add internal notes( percentage support; date formatting)~~
   - ~~add API notes~~
-  - update README
-- use gem format
+  - ~~update README~~
+- ~~use gem format~~
+- move elements to the root folder (update readme)
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
   - windows (binary fmode?)/mac
-- negative access to arrays; limit both positive and negative?
+- negative access to arrays: limit limit limit enforce strictly to existing size
 
 ## Next
 - styles work
