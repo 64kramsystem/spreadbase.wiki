@@ -1,4 +1,4 @@
-== Internal notes
+## Internal notes
 
 - [Todo](https://github.com/saveriomiroddi/spreadbase/wiki/Todo)
 - [Won't support](https://github.com/saveriomiroddi/spreadbase/wiki/Won%27t-support)
