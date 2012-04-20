@@ -11,7 +11,7 @@
 - ~~ruby testing (compatibility 1.8.7)~~
 - documentation
   - add internal notes( percentage support; date formatting)
-  - add API notes
+  - ~~add API notes~~
   - update README
 - use gem format
 - further testing
