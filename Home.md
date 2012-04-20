@@ -1,6 +1,6 @@
 ## Internal notes
 
-- [Todo](https://github.com/saveriomiroddi/spreadbase/wiki/Todo)
+- [Todo (roadmap)](https://github.com/saveriomiroddi/spreadbase/wiki/Todo-%28roadmap%29)
 - [Won't support](https://github.com/saveriomiroddi/spreadbase/wiki/Won%27t-support)
 - [Testing notes](https://github.com/saveriomiroddi/spreadbase/wiki/Testing-notes)
 - [SimpleAccessLayer](https://github.com/saveriomiroddi/spreadbase/wiki/SimpleAccessLayer)
