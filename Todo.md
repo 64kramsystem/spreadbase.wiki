@@ -17,7 +17,7 @@
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
   - windows (binary fmode?)/mac
-
+- negative access to arrays; limit both positive and negative?
 
 ## Next
 - styles work
