@@ -24,6 +24,9 @@
   - more complex files, with programmatic changes => convert films.sqlite
   - windows (binary fmode?)/mac
 
+## Possible
+- range access column/row
+
 ## Next
 - styles work
   - remove name from styles
