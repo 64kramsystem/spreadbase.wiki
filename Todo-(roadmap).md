@@ -14,7 +14,7 @@
   - ~~add API notes~~
   - ~~update README~~
 - ~~use gem format~~
-* move elements to the root folder (update readme)
+- ~~move elements to the root folder (update readme)~~
 - internal structure/access
   - allow different-sized rows
   - negative access to arrays: limit limit limit enforce strictly to existing size
