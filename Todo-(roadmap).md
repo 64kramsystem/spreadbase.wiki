@@ -14,11 +14,13 @@
   - ~~add API notes~~
   - ~~update README~~
 - ~~use gem format~~
-- move elements to the root folder (update readme)
+* move elements to the root folder (update readme)
+- internal structure/access
+  - allow different-sized rows
+  - negative access to arrays: limit limit limit enforce strictly to existing size
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
   - windows (binary fmode?)/mac
-- negative access to arrays: limit limit limit enforce strictly to existing size
 
 ## Next
 - styles work
