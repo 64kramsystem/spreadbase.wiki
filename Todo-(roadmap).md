@@ -17,8 +17,8 @@
 - ~~move elements to the root folder (update readme)~~
 - other code changes
   - ~~negative access to arrays: limit limit limit enforce strictly to existing size~~
-  - add append_row/column: code + docs
-  - pretty print document/table
+  - ~~add append_row/column: code + docs~~
+  - ~~pretty print document/table~~
   - allow different-sized rows
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
