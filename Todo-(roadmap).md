@@ -15,15 +15,15 @@
   - ~~update README~~
 - ~~use gem format~~
 - ~~move elements to the root folder (update readme)~~
-- other code changes
+- ~~other code changes~~
   - ~~negative access to arrays: limit limit limit enforce strictly to existing size~~
   - ~~add append_row/column: code + docs~~
   - ~~pretty print document/table~~
   - ~~allow different-sized rows~~
 - further testing
+  - eat dogfood films.sqlite
   - mac testing
   - windows testing
-  - more complex files, with programmatic changes => convert films.sqlite
 - push gem
 
 ## Possible
