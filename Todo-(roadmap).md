@@ -19,10 +19,12 @@
   - ~~negative access to arrays: limit limit limit enforce strictly to existing size~~
   - ~~add append_row/column: code + docs~~
   - ~~pretty print document/table~~
-  - allow different-sized rows
+  - ~~allow different-sized rows~~
 - further testing
+  - mac testing
+  - windows testing
   - more complex files, with programmatic changes => convert films.sqlite
-  - windows (binary fmode?)/mac
+- push gem
 
 ## Possible
 - range access column/row
