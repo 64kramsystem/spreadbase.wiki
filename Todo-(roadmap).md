@@ -37,3 +37,4 @@
 - support formulas
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
+- insertions/modifications over boundaries
