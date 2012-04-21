@@ -1,6 +1,6 @@
 # General map
 
-## v1.0
+## v0.1 (expected: 2012/Apr/24)
 - ~~complete UTs~~
 - ~~test against real documents~~
   - ~~how are encoded empty rows/columns? column repeat?~~
