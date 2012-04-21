@@ -16,8 +16,8 @@
 - ~~use gem format~~
 - ~~move elements to the root folder (update readme)~~
 - internal structure/access
+  - ~~negative access to arrays: limit limit limit enforce strictly to existing size~~
   - allow different-sized rows
-  - negative access to arrays: limit limit limit enforce strictly to existing size
 - add append_row/column
 - further testing
   - more complex files, with programmatic changes => convert films.sqlite
