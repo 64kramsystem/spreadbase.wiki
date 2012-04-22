@@ -20,6 +20,7 @@
   - ~~add append_row/column: code + docs~~
   - ~~pretty print document/table~~
   - ~~allow different-sized rows~~
+- store columns width
 - further testing
   - eat dogfood films.sqlite
   - mac testing
