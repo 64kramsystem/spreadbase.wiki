@@ -23,7 +23,7 @@
 - store columns width
   - ~~encoding/decoding~~
   - table columns add/remove
-  - describe rows addition/removal respect to column width styles
+  - describe rows addition/removal respect to column width styles (add UTs)
 - further testing
   - eat dogfood films.sqlite
   - mac testing
