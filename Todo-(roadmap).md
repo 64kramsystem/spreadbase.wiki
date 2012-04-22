@@ -30,10 +30,8 @@
   - windows testing
 - push gem
 
-## Possible
-- range access column/row
-
 ## Next
+- range access column/row
 - styles work
   - remove name from styles
   - styles merge
