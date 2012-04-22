@@ -21,6 +21,8 @@
   - ~~pretty print document/table~~
   - ~~allow different-sized rows~~
 - store columns width
+  - ~~encoding/decoding~~
+  - table columns add/remove
 - further testing
   - eat dogfood films.sqlite
   - mac testing
