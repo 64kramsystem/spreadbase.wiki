@@ -24,11 +24,15 @@
   - ~~encoding/decoding~~
   - ~~table columns add/remove~~
   - ~~describe rows addition/removal respect to column width styles (add UTs)~~
+- ~~support string encodings~~
 - further testing
   - eat dogfood films.sqlite
   - mac testing
   - windows testing
+- cleanup rdoc
 - push gem
+  - how are is the rdoc documentation published?
+  - publish (http://j.mp/IJPXVI)
 
 ## Possible release inclusions
 - complete UTs
