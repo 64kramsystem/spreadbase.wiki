@@ -20,7 +20,7 @@
   - ~~add append_row/column: code + docs~~
   - ~~pretty print document/table~~
   - ~~allow different-sized rows~~
-- store columns width
+- ~~store columns width~~
   - ~~encoding/decoding~~
   - ~~table columns add/remove~~
   - ~~describe rows addition/removal respect to column width styles (add UTs)~~
