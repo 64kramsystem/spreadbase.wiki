@@ -29,7 +29,7 @@
   - eat dogfood films.sqlite
   - mac testing
   - windows testing
-- cleanup rdoc
+- cleanup rdoc (add a simple comment, and a link in the main class to the github page)
 - push gem
   - how are is the rdoc documentation published?
   - publish (http://j.mp/IJPXVI)
