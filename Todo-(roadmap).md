@@ -30,8 +30,10 @@
   - windows testing
 - push gem
 
-## Next
+## Possible release inclusions
 - complete UTs
+
+## Next
 - range access column/row
 - styles work
   - remove name from styles
