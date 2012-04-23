@@ -26,12 +26,14 @@
   - ~~describe rows addition/removal respect to column width styles (add UTs)~~
 - ~~support string encodings~~
 - further testing
-  - eat dogfood films.sqlite
+  - ~~eat dogfood films.sqlite~~
+  - ~~added Fixnum decoding support~~
+  - ~~added option for Float/BigDecimal decoding~~
   - mac testing
   - windows testing
 - cleanup rdoc (add a simple comment, and a link in the main class to the github page)
 - push gem
-  - how are is the rdoc documentation published?
+  - how is the rdoc documentation published?
   - publish (http://j.mp/IJPXVI)
 
 ## Possible release inclusions
