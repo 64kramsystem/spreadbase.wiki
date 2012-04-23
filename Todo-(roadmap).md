@@ -25,7 +25,7 @@
   - ~~table columns add/remove~~
   - ~~describe rows addition/removal respect to column width styles (add UTs)~~
 - ~~support string encodings~~
-- further testing
+- ~~further testing~~
   - ~~eat dogfood films.sqlite~~
   - ~~added Fixnum decoding support~~
   - ~~added option for Float/BigDecimal decoding~~
