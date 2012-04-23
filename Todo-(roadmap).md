@@ -49,6 +49,9 @@
   - parser for dates formatting (use treetop/other or write manually?)
 - support percentage
 - support formulas
+- minor optimizations:
+  - row without cells, but multiple columns repeated - don't save multiple nils
+  - use columns/rows repeated
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
 - insertions/modifications over boundaries
