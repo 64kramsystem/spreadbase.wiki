@@ -31,7 +31,7 @@
   - ~~added option for Float/BigDecimal decoding~~
   - ~~mac testing~~
   - ~~repeated rows support~~
-  - windows testing
+  - ~~windows testing~~
 - cleanup rdoc (add a simple comment, and a link in the main class to the github page)
 - push gem
   - how is the rdoc documentation published?
@@ -52,6 +52,7 @@
 - minor optimizations:
   - row without cells, but multiple columns repeated - don't save multiple nils
   - use columns/rows repeated
+- support windows
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
 - insertions/modifications over boundaries
