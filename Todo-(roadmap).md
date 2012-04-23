@@ -32,7 +32,7 @@
   - ~~mac testing~~
   - ~~repeated rows support~~
   - ~~windows testing~~
-- cleanup rdoc (add a simple comment, and a link in the main class to the github page)
+- ~~cleanup rdoc (add a simple comment, and a link in the main class to the github page)~~
 - push gem
   - how is the rdoc documentation published?
   - publish (http://j.mp/IJPXVI)
@@ -53,6 +53,7 @@
   - row without cells, but multiple columns repeated - don't save multiple nils
   - use columns/rows repeated
 - support windows
+- documentation cleanups
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
 - insertions/modifications over boundaries
