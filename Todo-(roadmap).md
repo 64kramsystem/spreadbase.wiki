@@ -29,7 +29,8 @@
   - ~~eat dogfood films.sqlite~~
   - ~~added Fixnum decoding support~~
   - ~~added option for Float/BigDecimal decoding~~
-  - mac testing
+  - ~~mac testing~~
+  - repeated rows support
   - windows testing
 - cleanup rdoc (add a simple comment, and a link in the main class to the github page)
 - push gem
