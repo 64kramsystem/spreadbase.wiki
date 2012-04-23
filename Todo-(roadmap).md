@@ -33,9 +33,10 @@
   - ~~repeated rows support~~
   - ~~windows testing~~
 - ~~cleanup rdoc (add a simple comment, and a link in the main class to the github page)~~
+- ~~support notes~~
 - push gem
-  - how is the rdoc documentation published?
   - publish (http://j.mp/IJPXVI)
+  - check rdoc documentation?
 
 ## Possible release inclusions
 - complete UTs
