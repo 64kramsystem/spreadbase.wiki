@@ -37,8 +37,9 @@
 - ~~push gem~~
   - ~~publish (http://j.mp/IJPXVI)~~
 
-## Next (VIP)
-- debug issues on *devnull*'s mac system 
+## v0.1.2 "I'm a complete disaster in what we're doing."
+- more in-depth tests on mac
+- fix FALSE read as 0
 
 ## Next
 - complete UTs
