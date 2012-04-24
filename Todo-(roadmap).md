@@ -1,6 +1,6 @@
 # General map
 
-## v0.1.1 (expected: Tue 2012/Apr/24)
+## v0.1.1 "Chi vive di speranza muore disperato" (expected: Tue 2012/Apr/24)
 - ~~complete UTs~~
 - ~~test against real documents~~
   - ~~how are encoded empty rows/columns? column repeat?~~
