@@ -34,14 +34,15 @@
   - ~~windows testing~~
 - ~~cleanup rdoc (add a simple comment, and a link in the main class to the github page)~~
 - ~~support notes~~
-- push gem
-  - publish (http://j.mp/IJPXVI)
-  - check rdoc documentation?
+- ~~push gem~~
+  - ~~publish (http://j.mp/IJPXVI)~~
 
-## Possible release inclusions
-- complete UTs
+## Next (VIP)
+- debug issues on *devnull*'s mac system 
 
 ## Next
+- complete UTs
+- publish rdoc
 - range access column/row
 - styles work
   - remove name from styles
