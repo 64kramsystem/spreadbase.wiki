@@ -1,6 +1,6 @@
 # General map
 
-## v0.1.1 "Chi vive di speranza, disperato muore" (expected: Tue 2012/Apr/24)
+## v0.1.1 (Tue 2012/Apr/24)
 - ~~complete UTs~~
 - ~~test against real documents~~
   - ~~how are encoded empty rows/columns? column repeat?~~
@@ -37,12 +37,13 @@
 - ~~push gem~~
   - ~~publish (http://j.mp/IJPXVI)~~
 
-## v0.1.2 "I'm a complete disaster in what we're doing."
-- more in-depth tests on mac
-- fix FALSE read as 0
+## v0.1.2 (Fri 2012/Apr/27)
+- ~~more in-depth tests on mac~~
+- ~~fix bugs found along the way~~
+- ~~fix FALSE read as 0~~
+- ~~complete UTs~~
 
 ## Next
-- complete UTs
 - publish rdoc
 - range access column/row
 - styles work
