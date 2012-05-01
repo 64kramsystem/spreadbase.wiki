@@ -43,24 +43,24 @@
 - ~~fix FALSE read as 0~~
 - ~~complete UTs~~
 
-## v0.1.3
-- range access column/row
+## v0.1.3 (Tue 2012/May/01)
+- ~~range access column/row~~
   - ~~code~~
-  - examples
+  - ~~examples~~
 
 ## Next
-- publish rdoc
+- support formulas
 - styles work
   - remove name from styles
   - styles merge
   - add date style to style
   - parser for dates formatting (use treetop/other or write manually?)
+- publish rdoc
 - support percentage
-- support formulas
 - minor optimizations:
   - row without cells, but multiple columns repeated - don't save multiple nils
   - use columns/rows repeated
-- support windows
+- support windows o/s
 - documentation cleanups
 - rubyzip behavior on blog
 - document styles interface. never expose? allow addition only? deletion? nothing at all?
