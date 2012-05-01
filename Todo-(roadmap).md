@@ -49,6 +49,7 @@
   - ~~examples~~
 
 ## Next
+- double check README
 - support formulas
 - styles work
   - remove name from styles
