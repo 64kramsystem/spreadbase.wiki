@@ -43,9 +43,13 @@
 - ~~fix FALSE read as 0~~
 - ~~complete UTs~~
 
+## v0.1.3
+- range access column/row
+  - ~~code~~
+  - examples
+
 ## Next
 - publish rdoc
-- range access column/row
 - styles work
   - remove name from styles
   - styles merge
