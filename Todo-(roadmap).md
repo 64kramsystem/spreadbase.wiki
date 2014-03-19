@@ -49,7 +49,11 @@
   - ~~examples~~
 
 ## Next
+- review everything
+  - simplify interface, and only later reimplement extra APIs with careful design
+  - review plan (first: flexible array?)
 - double check README
+- add code climate/travis-ci
 - support formulas
 - styles work
   - remove name from styles
