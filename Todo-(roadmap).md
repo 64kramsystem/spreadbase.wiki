@@ -1,5 +1,16 @@
 # General map
 
+## v0.1.3 (Tue 2012/May/01)
+- ~~range access column/row~~
+  - ~~code~~
+  - ~~examples~~
+
+## v0.1.2 (Fri 2012/Apr/27)
+- ~~more in-depth tests on mac~~
+- ~~fix bugs found along the way~~
+- ~~fix FALSE read as 0~~
+- ~~complete UTs~~
+
 ## v0.1.1 (Tue 2012/Apr/24)
 - ~~complete UTs~~
 - ~~test against real documents~~
@@ -36,17 +47,6 @@
 - ~~support notes~~
 - ~~push gem~~
   - ~~publish (http://j.mp/IJPXVI)~~
-
-## v0.1.2 (Fri 2012/Apr/27)
-- ~~more in-depth tests on mac~~
-- ~~fix bugs found along the way~~
-- ~~fix FALSE read as 0~~
-- ~~complete UTs~~
-
-## v0.1.3 (Tue 2012/May/01)
-- ~~range access column/row~~
-  - ~~code~~
-  - ~~examples~~
 
 ## Next
 - review everything
