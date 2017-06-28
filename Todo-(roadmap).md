@@ -1,4 +1,5 @@
-# General map
+## Next
+- (on demand)
 
 ## v0.1.3 (Tue 2012/May/01)
 - ~~range access column/row~~
@@ -47,6 +48,3 @@
 - ~~support notes~~
 - ~~push gem~~
   - ~~publish (http://j.mp/IJPXVI)~~
-
-## Next
-- (on demand)
