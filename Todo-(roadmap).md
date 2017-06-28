@@ -49,24 +49,4 @@
   - ~~publish (http://j.mp/IJPXVI)~~
 
 ## Next
-- review everything
-  - simplify interface, and only later reimplement extra APIs with careful design
-  - review plan (first: flexible array?)
-- double check README
-- add code climate/travis-ci
-- support formulas
-- styles work
-  - remove name from styles
-  - styles merge
-  - add date style to style
-  - parser for dates formatting (use treetop/other or write manually?)
-- publish rdoc
-- support percentage
-- minor optimizations:
-  - row without cells, but multiple columns repeated - don't save multiple nils
-  - use columns/rows repeated
-- support windows o/s
-- documentation cleanups
-- rubyzip behavior on blog
-- document styles interface. never expose? allow addition only? deletion? nothing at all?
-- insertions/modifications over boundaries
+- (on demand)
